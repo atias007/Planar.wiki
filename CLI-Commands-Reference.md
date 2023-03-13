@@ -1,564 +1,362 @@
-# CLI Commands Reference
-
-### `cluster`
-
+### cluster
 <table>
-  <tr>
-   <td colspan="2" ><strong><code>cluster</code></strong>
-   </td>
-  </tr>
-  <tr>
-   <td><code>hc|health-check</code>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td><code>nodes</code>
-   </td>
-   <td>
-   </td>
-  </tr>
+	<tr>
+		<td width="200px"><code>hc|health-check</code></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>nodes</code></td>
+		<td></td>
+	</tr>
 </table>
-
 <br/>
 
+### config
 <table>
-  <tr>
-   <td colspan="2" ><strong><code>config</code></strong>
-   </td>
-  </tr>
-  <tr>
-   <td width="200px"><code>add|upsert</code>
-   </td>
-   <td><code>&lt;key> &lt;value></code>
-   </td>
-  </tr>
-  <tr>
-   <td><code>flush</code>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td><code>get</code>
-   </td>
-   <td><code>&lt;key></code>
-   </td>
-  </tr>
-  <tr>
-   <td><code>ls|list</code>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td><code>remove|delete</code>
-   </td>
-   <td><code>&lt;key></code>
-   </td>
-  </tr>
+	<tr>
+		<td width="200px"><code>flush</code></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>get</code></td>
+		<td><code>&lt;key&gt;</code></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>ls|list</code></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>put|add</code></td>
+		<td><code>&lt;key&gt;</code> <code>&lt;value&gt;</code></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>remove|delete</code></td>
+		<td><code>&lt;key&gt;</code></td>
+	</tr>
 </table>
+<br/>
 
-
-
+### group
 <table>
-  <tr>
-   <td colspan="2" ><strong><code>group</code></strong>
-   </td>
-  </tr>
-  <tr>
-   <td><code>add</code>
-   </td>
-   <td><code>&lt;name></code>
-   </td>
-  </tr>
-  <tr>
-   <td><code>exclude</code>
-   </td>
-   <td><code>&lt;group id> &lt;user id></code>
-   </td>
-  </tr>
-  <tr>
-   <td><code>get</code>
-   </td>
-   <td><code>&lt;id></code>
-   </td>
-  </tr>
-  <tr>
-   <td><code>join</code>
-   </td>
-   <td><code>&lt;group id> &lt;user id></code>
-   </td>
-  </tr>
-  <tr>
-   <td><code>ls|list</code>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td><code>remove|delete</code>
-   </td>
-   <td><code>&lt;id></code>
-   </td>
-  </tr>
-  <tr>
-   <td><code>update</code>
-   </td>
-   <td><code>&lt;id> &lt;name> &lt;value></code>
-   </td>
-  </tr>
+	<tr>
+		<td width="200px"><code>add</code></td>
+		<td><code>&lt;name&gt;</code></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>exclude</code></td>
+		<td><code>&lt;group id&gt;</code> <code>&lt;user id&gt;</code></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>get</code></td>
+		<td><code>&lt;id&gt;</code></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>join</code></td>
+		<td><code>&lt;group id&gt;</code> <code>&lt;user id&gt;</code></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>ls|list</code></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>remove|delete</code></td>
+		<td><code>&lt;id&gt;</code></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>update</code></td>
+		<td><code>&lt;id&gt;</code> <code>&lt;name&gt;</code> <code>&lt;value&gt;</code></td>
+	</tr>
 </table>
+<br/>
 
-
-
+### history
 <table>
-  <tr>
-   <td colspan="2" ><strong><code>history</code></strong>
-   </td>
-  </tr>
-  <tr>
-   <td><code>count</code>
-   </td>
-   <td><code>[&lt;hours>]</code>
-   </td>
-  </tr>
-  <tr>
-   <td><code>data</code>
-   </td>
-   <td><code>&lt;id></code>
-   </td>
-  </tr>
-  <tr>
-   <td><code>ex</code>
-   </td>
-   <td><code>&lt;id></code>
-   </td>
-  </tr>
-  <tr>
-   <td><code>get</code>
-   </td>
-   <td><code>&lt;id></code>
-   </td>
-  </tr>
-  <tr>
-   <td><code>last</code>
-   </td>
-   <td><code>[&lt;last days>]</code>
-   </td>
-  </tr>
-  <tr>
-   <td><code>log</code>
-   </td>
-   <td><code>&lt;id></code>
-   </td>
-  </tr>
-  <tr>
-   <td><code>ls|list</code>
-   </td>
-   <td><code>[-a|--asc]</code> <code>[-f|--from &lt;from date>] [-j|--job &lt;id>] [-jb|job-group &lt;job group>] [-jt|--job-type &lt;value>] [-r|--rows &lt;rows>] [-s|--status &lt;Running|Success|Fail|Veto>] [-t|--to &lt;to date>] </code>
-   </td>
-  </tr>
+	<tr>
+		<td width="200px"><code>count</code></td>
+		<td><code>[&lt;hours&gt;]</code></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>data</code></td>
+		<td><code>&lt;id&gt;</code></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>ex</code></td>
+		<td><code>&lt;id&gt;</code></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>get</code></td>
+		<td><code>&lt;id&gt;</code></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>last</code></td>
+		<td><code>[&lt;last days&gt;]</code></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>log</code></td>
+		<td><code>&lt;id&gt;</code></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>ls|list</code></td>
+		<td><code>[-a|--asc]</code> <code>[-f|--from &lt;&quot;dd/MM/yyyy H:mm:ss&gt;&quot;]</code> <code>[-j|--job &lt;value&gt;]</code> <code>[-jg|--job-group &lt;value&gt;]</code> <code>[-jt|--job-type &lt;value&gt;]</code> <code>[-r|--rows &lt;value&gt;]</code> <code>[-s|--status &lt;value&gt;]</code> <code>[-t|--to &lt;&quot;dd/MM/yyyy H:mm:ss&gt;&quot;]</code></td>
+	</tr>
 </table>
+<br/>
 
-
-
+### job
 <table>
-  <tr>
-   <td colspan="2" ><strong><code>job</code></strong>
-   </td>
-  </tr>
-  <tr>
-   <td><code>add</code>
-   </td>
-   <td><code>&lt;folder></code>
-   </td>
-  </tr>
-  <tr>
-   <td><code>data</code>
-   </td>
-   <td><code>&lt;id> &lt;upsert|remove> [&lt;key>] [&lt;value>]</code>
-   </td>
-  </tr>
-  <tr>
-   <td><code>get|inspect</code>
-   </td>
-   <td><code>&lt;id></code>
-   </td>
-  </tr>
-  <tr>
-   <td><code>invoke</code>
-   </td>
-   <td><code>&lt;id> [-n|--now &lt;now_value:"dd/mm/yyyy hh:mm">]</code>
-   </td>
-  </tr>
-  <tr>
-   <td><code>jobfile</code>
-   </td>
-   <td><code>&lt;name></code>
-   </td>
-  </tr>
-  <tr>
-   <td><code>jobfiles</code>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td><code>ls|list</code>
-   </td>
-   <td><code>[-a|--all] [-q|--quiet] [-s|--system] [-t|--type &lt;value>]</code>
-   </td>
-  </tr>
-  <tr>
-   <td><code>next</code>
-   </td>
-   <td><code>&lt;id></code>
-   </td>
-  </tr>
-  <tr>
-   <td><code>pause</code>
-   </td>
-   <td><code>&lt;id></code>
-   </td>
-  </tr>
-  <tr>
-   <td><code>pause-all</code>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td><code>prev</code>
-   </td>
-   <td><code>&lt;id></code>
-   </td>
-  </tr>
-  <tr>
-   <td><code>remove|delete</code>
-   </td>
-   <td><code>&lt;id></code>
-   </td>
-  </tr>
-  <tr>
-   <td><code>resume</code>
-   </td>
-   <td><code>&lt;id></code>
-   </td>
-  </tr>
-  <tr>
-   <td><code>resume-all</code>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td><code>running</code>
-   </td>
-   <td><code>[&lt;fire instance id>] [-d|--details] [-it|--iterative] [-q|--quiet]</code>
-   </td>
-  </tr>
-  <tr>
-   <td><code>running-ex</code>
-   </td>
-   <td><code>&lt;fire instance id></code>
-   </td>
-  </tr>
-  <tr>
-   <td><code>running-log</code>
-   </td>
-   <td><code>&lt;fire instance id></code>
-   </td>
-  </tr>
-  <tr>
-   <td><code>settings</code>
-   </td>
-   <td><code>&lt;id></code>
-   </td>
-  </tr>
-  <tr>
-   <td><code>stop</code>
-   </td>
-   <td><code>[&lt;fire instance id>]</code>
-   </td>
-  </tr>
-  <tr>
-   <td><code>test</code>
-   </td>
-   <td><code>&lt;id> [-n|--now &lt;now_value:"dd/mm/yyyy hh:mm">]</code>
-   </td>
-  </tr>
-  <tr>
-   <td><code>update</code>
-   </td>
-   <td><code>&lt;folder> [all, all-job, all-trigger, job, job-data, properties, triggers, triggers-data]</code>
-   </td>
-  </tr>
+	<tr>
+		<td width="200px"><code>add</code></td>
+		<td><code>&lt;folder&gt;</code></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>data</code></td>
+		<td><code>&lt;id&gt;</code> <code>&lt;put|remove&gt;</code> <code>[&lt;key&gt;]</code> <code>[&lt;value&gt;]</code></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>get|inspect</code></td>
+		<td><code>&lt;id&gt;</code></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>invoke</code></td>
+		<td><code>&lt;id&gt;</code> <code>[-n|--now &lt;&quot;dd/MM/yyyy H:mm:ss&gt;&quot;]</code></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>jobfile</code></td>
+		<td><code>&lt;name&gt;</code></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>jobfiles</code></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>ls|list</code></td>
+		<td><code>[-a|--all]</code> <code>[-q|--quiet]</code> <code>[-s|--system]</code> <code>[-t|--type &lt;value&gt;]</code></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>next</code></td>
+		<td><code>&lt;id&gt;</code></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>pause</code></td>
+		<td><code>&lt;id&gt;</code></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>pause-all</code></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>prev</code></td>
+		<td><code>&lt;id&gt;</code></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>remove|delete</code></td>
+		<td><code>&lt;id&gt;</code></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>resume</code></td>
+		<td><code>&lt;id&gt;</code></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>resume-all</code></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>running</code></td>
+		<td><code>[&lt;fire instance id&gt;]</code> <code>[-d|--details]</code> <code>[-it|--iterative]</code> <code>[-q|--quiet]</code></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>running-ex</code></td>
+		<td><code>&lt;fire instance id&gt;</code></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>running-log</code></td>
+		<td><code>&lt;fire instance id&gt;</code></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>settings</code></td>
+		<td><code>&lt;id&gt;</code></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>stop</code></td>
+		<td><code>&lt;fire instance id&gt;</code></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>test</code></td>
+		<td><code>&lt;id&gt;</code> <code>[-n|--now &lt;&quot;dd/MM/yyyy H:mm:ss&gt;&quot;]</code></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>update</code></td>
+		<td><code>&lt;folder&gt;</code> <code>[&lt;all|all-job|all-trigger|job-details|job-data|properties|triggers|triggers-data&gt;]</code></td>
+	</tr>
 </table>
+<br/>
 
-
-
+### monitor
 <table>
-  <tr>
-   <td colspan="2" ><strong><code>monitor</code></strong>
-   </td>
-  </tr>
-  <tr>
-   <td><code>add</code>
-   </td>
-   <td><code>[-a|--arguments &lt;value>] [-e|--event &lt;value>] [-g|--group &lt;value>] [-h|--hook &lt;value>] [-jg|--job-group &lt;value>] [-n|--name &lt;value>] [-t|--title &lt;value>]</code>
-<p>
-<code>[leave empty to open wizard...]</code>
-   </td>
-  </tr>
-  <tr>
-   <td><code>events</code>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td><code>hooks</code>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td><code>ls|list</code>
-   </td>
-   <td><code>[&lt;job id | job group>]</code>
-   </td>
-  </tr>
-  <tr>
-   <td><code>reload</code>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td><code>remove|delete</code>
-   </td>
-   <td><code>&lt;id></code>
-   </td>
-  </tr>
-  <tr>
-   <td><code>test</code>
-   </td>
-   <td><code>&lt;hook> &lt;execution-fail|execution-success|execution-start|</code>
-<p>
-<code>execution-end|job-added|scheduler-started> &lt;group id></code>
-   </td>
-  </tr>
-  <tr>
-   <td><code>update</code>
-   </td>
-   <td><code>&lt;id> &lt;name> &lt;value></code>
-   </td>
-  </tr>
+	<tr>
+		<td width="200px"><code>add</code></td>
+		<td><code>[-a|--arguments &lt;value&gt;]</code> <code>[-e|--event &lt;value&gt;]</code> <code>[-g|--group &lt;value&gt;]</code> <code>[-h|--hook &lt;value&gt;]</code> <code>[-jg|--job-group &lt;value&gt;]</code> <code>[-n|--name &lt;value&gt;]</code> <code>[-t|--title &lt;value&gt;]</code></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>events</code></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>hooks</code></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>ls</code></td>
+		<td><code>[&lt;job id | job group&gt;]</code></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>reload</code></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>remove|delete</code></td>
+		<td><code>&lt;id&gt;</code></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>test</code></td>
+		<td><code>&lt;hook&gt;</code> <code>&lt;execution-fail|execution-success|execution-start|execution-end|job-added|scheduler-started&gt;</code> <code>&lt;group id&gt;</code></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>update</code></td>
+		<td><code>&lt;id&gt;</code> <code>&lt;name&gt;</code> <code>&lt;value&gt;</code></td>
+	</tr>
 </table>
+<br/>
 
-
-
+### service
 <table>
-  <tr>
-   <td colspan="2" ><strong><code>service</code></strong>
-   </td>
-  </tr>
-  <tr>
-   <td><code>calendars</code>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td><code>env</code>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td><code>hc|health-check</code>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td><code>info</code>
-   </td>
-   <td><code>[&lt;key>]</code>
-   </td>
-  </tr>
-  <tr>
-   <td><code>log-level</code>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td><code>login</code>
-   </td>
-   <td><code>&lt;host> &lt;port> [-s|--ssl] [-u|--user &lt;user>] [-p|--password &lt;password>] [-r|--remember] [-rd|--remember-days] [-it|--iterative] </code>
-<p>
-<code>[-c|--color &lt;yellow|green|red|lime|aqua|blue| invert-white|invert-yellow|invert-red|invert-purple|</code>
-<p>
-<code>invert-aqua| invert-green>]</code>
-   </td>
-  </tr>
-  <tr>
-   <td><code>logout</code>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td><code>start</code>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td><code>stop</code>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td><code>version</code>
-   </td>
-   <td>
-   </td>
-  </tr>
+	<tr>
+		<td width="200px"><code>calendars</code></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>env</code></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>hc|health-check</code></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>info</code></td>
+		<td><code>[&lt;key&gt;]</code></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>log-level</code></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>login</code></td>
+		<td><code>&lt;host&gt;</code> <code>&lt;port&gt;</code> <code>[-c|--color &lt;default|white|yellow|green|red|lime|aqua|blue|invert-white|invert-yellow|invert-red|invert-purple|invert-aqua|invert-green&gt;]</code> <code>[-it|--iterative]</code> <code>[-p|--password &lt;value&gt;]</code> <code>[-r|--remember]</code> <code>[-rd|--remember-days &lt;value&gt;]</code> <code>[-s|--ssl]</code> <code>[-u|--user &lt;value&gt;]</code></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>logout</code></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>start</code></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>stop</code></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>version</code></td>
+		<td></td>
+	</tr>
 </table>
+<br/>
 
-
-
+### trace
 <table>
-  <tr>
-   <td colspan="2" ><strong><code>trace</code></strong>
-   </td>
-  </tr>
-  <tr>
-   <td><code>ex</code>
-   </td>
-   <td><code>&lt;id></code>
-   </td>
-  </tr>
-  <tr>
-   <td><code>ls|list</code>
-   </td>
-   <td><code>[-r|--rows &lt;rows>] [-a|--asc] [-f|--from &lt;from date>] [-t|--to &lt;to date>] [-l|--level &lt;Verbose|Debug|Information|Warning|Error|Fatal>]</code>
-   </td>
-  </tr>
-  <tr>
-   <td><code>prop</code>
-   </td>
-   <td><code>&lt;id></code>
-   </td>
-  </tr>
+	<tr>
+		<td width="200px"><code>count</code></td>
+		<td><code>[&lt;hours&gt;]</code></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>ex</code></td>
+		<td><code>&lt;id&gt;</code></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>ls|list</code></td>
+		<td><code>[-a|--asc]</code> <code>[-f|--from &lt;&quot;dd/MM/yyyy H:mm:ss&gt;&quot;]</code> <code>[-l|--level &lt;value&gt;]</code> <code>[-r|--rows &lt;value&gt;]</code> <code>[-t|--to &lt;&quot;dd/MM/yyyy H:mm:ss&gt;&quot;]</code></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>prop</code></td>
+		<td><code>&lt;id&gt;</code></td>
+	</tr>
 </table>
+<br/>
 
-
-
+### trigger
 <table>
-  <tr>
-   <td colspan="2" ><strong><code>trigger</code></strong>
-   </td>
-  </tr>
-  <tr>
-   <td><code>all-paused</code>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td><code>cronexpr</code>
-   </td>
-   <td><code>&lt;cron expression></code>
-   </td>
-  </tr>
-  <tr>
-   <td><code>data</code>
-   </td>
-   <td><code>&lt;trigger id> &lt;upsert|remove|clear> [&lt;key>] [&lt;value>]</code>
-   </td>
-  </tr>
-  <tr>
-   <td><code>get</code>
-   </td>
-   <td><code>&lt;trigger id></code>
-   </td>
-  </tr>
-  <tr>
-   <td><code>pause</code>
-   </td>
-   <td><code>&lt;trigger id></code>
-   </td>
-  </tr>
-  <tr>
-   <td><code>remove|delete</code>
-   </td>
-   <td><code>&lt;trigger id></code>
-   </td>
-  </tr>
-  <tr>
-   <td><code>resume</code>
-   </td>
-   <td><code>&lt;trigger id></code>
-   </td>
-  </tr>
-  <tr>
-   <td><code>ls|list</code>
-   </td>
-   <td><code>&lt;job id> [-q|--quiet]</code>
-   </td>
-  </tr>
+	<tr>
+		<td width="200px"><code>cronexpr</code></td>
+		<td><code>&lt;expression&gt;</code></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>data</code></td>
+		<td><code>&lt;id&gt;</code> <code>&lt;put|remove&gt;</code> <code>[&lt;key&gt;]</code> <code>[&lt;value&gt;]</code></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>get</code></td>
+		<td><code>&lt;id&gt;</code> <code>[-q|--quiet]</code></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>ls|list</code></td>
+		<td><code>&lt;id&gt;</code> <code>[-q|--quiet]</code></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>pause</code></td>
+		<td><code>&lt;id&gt;</code></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>paused</code></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>remove|delete</code></td>
+		<td><code>&lt;id&gt;</code></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>resume</code></td>
+		<td><code>&lt;id&gt;</code></td>
+	</tr>
 </table>
+<br/>
 
-
-
+### user
 <table>
-  <tr>
-   <td colspan="2" ><strong><code>user</code></strong>
-   </td>
-  </tr>
-  <tr>
-   <td><code>add</code>
-   </td>
-   <td><code>-u|--username &lt;username> -f|--firstname &lt;firstname> [-l|--lastname &lt;lastname>] [-e|--email &lt;email>] [-p|--phone-number &lt;phone number>] </code>
-<p>
-<code>[leave empty to open wizard...]</code>
-   </td>
-  </tr>
-  <tr>
-   <td><code>get</code>
-   </td>
-   <td><code>&lt;id></code>
-   </td>
-  </tr>
-  <tr>
-   <td><code>ls|list</code>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td><code>remove|delete</code>
-   </td>
-   <td><code>&lt;id></code>
-   </td>
-  </tr>
-  <tr>
-   <td><code>reset-password</code>
-   </td>
-   <td><code>&lt;id></code>
-   </td>
-  </tr>
-  <tr>
-   <td><code>update</code>
-   </td>
-   <td><code>&lt;id> &lt;property name> &lt;property value></code>
-   </td>
-  </tr>
+	<tr>
+		<td width="200px"><code>add</code></td>
+		<td><code>[-e|--email &lt;value&gt;]</code> <code>[-f|--firstname &lt;value&gt;]</code> <code>[-l|--lastname &lt;value&gt;]</code> <code>[-p|--phone-number &lt;value&gt;]</code> <code>[-u|--username &lt;value&gt;]</code></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>get</code></td>
+		<td><code>&lt;id&gt;</code></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>ls|list</code></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>remove|delete</code></td>
+		<td><code>&lt;id&gt;</code></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>reset-password</code></td>
+		<td><code>&lt;id&gt;</code></td>
+	</tr>
+	<tr>
+		<td width="200px"><code>update</code></td>
+		<td><code>&lt;id&gt;</code> <code>&lt;name&gt;</code> <code>&lt;value&gt;</code></td>
+	</tr>
 </table>
+<br/>
 
