@@ -1,4 +1,5 @@
 ### cluster
+
 <table>
 	<tr>
 		<td width="200px"><code>hc|health-check</code></td>
